@@ -9,7 +9,7 @@ A plataforma permitirá que os clientes visualizem horários disponíveis, agend
 * [Bernardo Alvim](https://github.com/alvimdev)
 * [Gabriela Alvarenga](https://github.com/gabialvarenga)
 * [Marcos Alberto](https://github.com/marcosffp)
-* [Mateus Araujo](https://github.com/teteuw)
+* [Mateus Araujo](https://github.com/mateusdsoc)
 * [Rafael Moura](https://github.com/RafaelMouraG)
 * [Túlio Henrique](https://github.com/tulio44)
 
